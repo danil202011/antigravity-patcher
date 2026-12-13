@@ -16,3 +16,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# local logon autopatch task
+autopatch.ps1
+autopatch.log
